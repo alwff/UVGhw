@@ -1,0 +1,20 @@
+# Build folders
+Debug/
+Release/
+
+# Compiled files
+*.o
+*.elf
+*.map
+*.hex
+*.bin
+*.d
+
+# IDE files
+*.project
+*.cproject
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
