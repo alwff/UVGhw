@@ -1,4 +1,4 @@
-# UVG Hardware Projects
+# UVG Projects
 
 This repository contains my coursework and projects in embedded systems and digital electronics.
 
